@@ -1,0 +1,18 @@
+﻿namespace: Game
+className: EntityAPI
+directory: Assets/Scripts/Game/
+aggressiveInlining: true
+unsafe: false
+entityType: IEntity
+
+imports:
+- Atomic.Entities
+- UnityEngine
+- Atomic.Elements
+
+tags:
+
+values:
+- Position: IVariable<Vector3>
+- Direction: IVariable<Vector3>
+- Speed: IValue<float>
