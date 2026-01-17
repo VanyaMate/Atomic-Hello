@@ -22,6 +22,7 @@ namespace Game
 		public static readonly int Position; // IVariable<Vector3>
 		public static readonly int Direction; // IVariable<Vector3>
 		public static readonly int Speed; // IValue<float>
+		public static readonly int Target; // IValue<IEntity>
 
 		static EntityAPI()
 		{
@@ -29,6 +30,7 @@ namespace Game
 			Position = NameToId(nameof(Position));
 			Direction = NameToId(nameof(Direction));
 			Speed = NameToId(nameof(Speed));
+			Target = NameToId(nameof(Target));
 		}
 
 
@@ -97,6 +99,28 @@ namespace Game
 
 		[MethodImpl(MethodImplOptions.AggressiveInlining)]
 		public static void SetSpeed(this IEntity entity, IValue<float> value) => entity.SetValue(Speed, value);
+
+		#endregion
+
+		#region Target
+
+		[MethodImpl(MethodImplOptions.AggressiveInlining)]
+		public static IValue<IEntity> GetTarget(this IEntity entity) => entity.GetValue<IValue<IEntity>>(Target);
+
+		[MethodImpl(MethodImplOptions.AggressiveInlining)]
+		public static bool TryGetTarget(this IEntity entity, out IValue<IEntity> value) => entity.TryGetValue(Target, out value);
+
+		[MethodImpl(MethodImplOptions.AggressiveInlining)]
+		public static void AddTarget(this IEntity entity, IValue<IEntity> value) => entity.AddValue(Target, value);
+
+		[MethodImpl(MethodImplOptions.AggressiveInlining)]
+		public static bool HasTarget(this IEntity entity) => entity.HasValue(Target);
+
+		[MethodImpl(MethodImplOptions.AggressiveInlining)]
+		public static bool DelTarget(this IEntity entity) => entity.DelValue(Target);
+
+		[MethodImpl(MethodImplOptions.AggressiveInlining)]
+		public static void SetTarget(this IEntity entity, IValue<IEntity> value) => entity.SetValue(Target, value);
 
 		#endregion
     }

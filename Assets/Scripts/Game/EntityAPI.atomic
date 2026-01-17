@@ -16,3 +16,4 @@ values:
 - Position: IVariable<Vector3>
 - Direction: IVariable<Vector3>
 - Speed: IValue<float>
+- Target: IValue<IEntity>
