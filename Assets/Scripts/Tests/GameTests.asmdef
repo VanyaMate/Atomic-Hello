@@ -1,0 +1,24 @@
+{
+    "name": "GameTests",
+    "rootNamespace": "",
+    "references": [
+        "GUID:add07a8ee63cb9340a1c4c7f98474300",
+        "GUID:a953053e80bb4f599f6a51d42532f103",
+        "GUID:f06f28e7a0d24ff18d1b4e4acec49d4d"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "nunit.framework.dll"
+    ],
+    "autoReferenced": true,
+    "defineConstraints": [
+        "UNITY_INCLUDE_TESTS"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
